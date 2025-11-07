@@ -1,0 +1,171 @@
+[
+  {
+    "region": "vik_reg_cell_daltain_primary",
+    "resource": "res_vik_iron",
+    "buildings": [
+      "vik_foreigners"
+    ]
+  },
+  {
+    "region": "vik_reg_rofeceaster_primary",
+    "resource": "res_vik_farm",
+    "buildings": [
+      "vik_orchard"
+    ]
+  },
+  {
+    "region": "vik_reg_din_prys_primary",
+    "resource": "res_vik_leather",
+    "buildings": [
+      "vik_foreigners"
+    ]
+  },
+  {
+    "region": "vik_reg_stornochway_primary",
+    "resource": "res_vik_salt",
+    "buildings": [
+      "vik_foreigners"
+    ]
+  },
+  {
+    "region": "vik_reg_aelmham_primary",
+    "resource": "res_vik_cloth",
+    "buildings": [
+      "vik_foreigners"
+    ]
+  },
+  {
+    "region": "vik_reg_northhamtun_primary",
+    "resource": "res_vik_fort",
+    "buildings": [
+      "vik_borough"
+    ]
+  },
+  {
+    "region": "vik_reg_cair_mirddin_primary",
+    "resource": "res_vik_farm",
+    "buildings": [
+      "vik_orchard"
+    ]
+  },
+  {
+    "region": "vik_reg_oxnaforda_primary",
+    "resource": "res_vik_farm",
+    "buildings": [
+      "vik_orchard",
+      "vik_oxford"
+    ]
+  },
+  {
+    "region": "vik_reg_tilaburg_primary",
+    "resource": "res_vik_salt",
+    "buildings": [
+      "vik_foreigners"
+    ]
+  },
+  {
+    "region": "vik_reg_ros_ailithir_primary",
+    "resource": "res_vik_wood",
+    "buildings": [
+      "vik_school_ros"
+    ]
+  },
+  {
+    "region": "vik_reg_scireburnan_primary",
+    "resource": "res_vik_farm",
+    "buildings": [
+      "vik_orchard"
+    ]
+  },
+  {
+    "region": "vik_reg_torfness_primary",
+    "resource": "res_vik_farm",
+    "buildings": [
+      "vik_foreigners"
+    ]
+  },
+  {
+    "region": "vik_reg_otergimele_primary",
+    "resource": "res_vik_farm",
+    "buildings": [
+      "vik_foreigners"
+    ]
+  },
+  {
+    "region": "vik_reg_ebbesham_primary",
+    "resource": "res_vik_pottery",
+    "buildings": [
+      "vik_foreigners"
+    ]
+  },
+  {
+    "region": "vik_reg_thursa_primary",
+    "resource": "res_vik_silver",
+    "buildings": [
+      "vik_foreigners"
+    ]
+  },
+  {
+    "region": "vik_reg_buccingahamm_primary",
+    "resource": "res_vik_pottery",
+    "buildings": [
+      "vik_foreigners"
+    ]
+  },
+  {
+    "region": "vik_reg_snotingaham_primary",
+    "resource": "res_vik_fort",
+    "buildings": [
+      "vik_borough"
+    ]
+  },
+  {
+    "region": "vik_reg_heslerton_primary",
+    "resource": "res_vik_copper",
+    "buildings": [
+      "vik_foreigners"
+    ]
+  },
+  {
+    "region": "vik_reg_deoraby_primary",
+    "resource": "res_vik_leather",
+    "buildings": [
+      "vik_foreigners"
+    ]
+  },
+  {
+    "region": "vik_reg_coldingaham_primary",
+    "resource": "res_vik_leather",
+    "buildings": [
+      "vik_foreigners"
+    ]
+  },
+  {
+    "region": "vik_reg_lindcylne_primary",
+    "resource": "res_vik_fort",
+    "buildings": [
+      "vik_borough"
+    ]
+  },
+  {
+    "region": "vik_reg_rocheberie_primary",
+    "resource": "res_vik_farm",
+    "buildings": [
+      "vik_orchard"
+    ]
+  },
+  {
+    "region": "vik_reg_dun_aberte_primary",
+    "resource": "res_vik_pottery",
+    "buildings": [
+      "vik_foreigners"
+    ]
+  },
+  {
+    "region": "vik_reg_steanford_primary",
+    "resource": "res_vik_market",
+    "buildings": [
+      "vik_borough"
+    ]
+  }
+]

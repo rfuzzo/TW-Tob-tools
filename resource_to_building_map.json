@@ -1,0 +1,20 @@
+{
+  "res_vik_saint": "vik_monastery",
+  "res_vik_pottery": "vik_pottery",
+  "res_vik_market": "vik_market",
+  "res_vik_leather": "vik_hunting",
+  "res_vik_tin": "vik_tin",
+  "res_vik_trade": "vik_trade",
+  "res_vik_gold": "vik_gold",
+  "res_vik_fish": "vik_fishing",
+  "res_vik_herring": "vik_herring_port",
+  "res_vik_trade_port": "vik_trade_port",
+  "res_vik_fort": "vik_great_hall",
+  "res_vik_salt": "vik_salt",
+  "res_vik_farm": "vik_farm",
+  "res_vik_port": "vik_port",
+  "res_vik_iron": "vik_iron",
+  "res_vik_cloth": "vik_cloth",
+  "res_vik_copper": "vik_copper",
+  "res_vik_silver": "vik_silver"
+}
